@@ -1,19 +1,44 @@
 /* eslint-disable max-classes-per-file */
 
 class Shape {
+  constructor(type) {
+    this.type = type;
+  }
+  getArea() {
+    return 0;
+  }
+};
+
+class Circle extends Shape {
+  constructor(radius) {
+    super('Circle');
+    this.radius = radius;
+  }
+  getArea() {
+    return Math.PI * (radius ** 2)
+  }
+
+
+};
+
+class Rectangle extends Shape {
+  constructor(length, width) {
+    super('Rectangle')
+    this.length = length;
+    this.width = width;
+  }
+  getArea() {
+    return this.length * this.width
+  }
 
 }
 
-class Circle {
+class Square extends Shape {
+  constructor(side) {
+    super(side, side)
+    this.type = 'Square';
 
-}
-
-class Rectangle {
-
-}
-
-class Square {
-
+  }
 }
 
 module.exports = {
