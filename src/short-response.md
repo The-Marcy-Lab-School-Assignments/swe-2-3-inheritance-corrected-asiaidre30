@@ -14,7 +14,8 @@ For each prompt below, write your response in the space provided. Aim to answer 
 In your own words, define what **inheritance** is in object-oriented programming. Then, explain what benefits it provides to developers who use it. Consider what problem it solves — what would be harder or messier without inheritance?
 
 ## Response 1
- **Inheritance** in object-oriented programming lets one class reuse the properties and methods of another class. ``It helps developers avoid repeating the same code and keeps programs organized``. Without inheritance, you would have to rewrite similar logic in every class, making the code messier and harder to maintain.
+
+---
 
 ## Prompt 2
 
@@ -39,7 +40,8 @@ const rex = new Puppy();
 Explain what happens when `rex.eat()` is invoked. In your answer, describe the role of **inheritance** and the **prototype chain**.
 
 ## Response 3
-When ``rex.eat()`` is called, JavaScript checks the Puppy object first, doesn’t find eat(), then moves up the prototype chain to Dog, and finally to Animal, where the method exists. Because of inheritance, Puppy automatically has access to methods defined in Dog and Animal, so eat() runs and returns ``"eating``."
+
+--- 
 
 ## Prompt 3
 
@@ -70,4 +72,3 @@ class Manager extends Employee {
 Complete the `Manager` class by filling in the `constructor` and `getDetails` methods. Explain why you need to use `super` in each method and what would happen if you didn't use it.
 
 ## Response 3
-You use super() in the Manager constructor to call the Employee constructor so the name and salary properties are set correctly. ``In getDetails(), super.getDetails() lets you reuse the Employee details instead of rewriting them``. Without super, the code would break because the parent class wouldn’t initialize, and you’d lose the inherited behavior
